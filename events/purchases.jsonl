@@ -4195,3 +4195,16 @@
 {"id":"fill:1795869948019:1523.42:0.18888","t":1795869948019,"source":"protocol_buyback","kntq":1523.42,"usd":287.7435696}
 {"id":"ely:0xa80efb366e60ea1783ab20759ba0e74226905d01bd27b75216f19eeb575b00a0:0","t":1795858670000,"source":"partner:ascend","kntq":90.29155701,"usd":17.3883480489858}
 {"id":"ely:0xa80efb366e60ea1783ab20759ba0e74226905d01bd27b75216f19eeb575b00a0:1","t":1795858670000,"source":"partner:ascend","kntq":135.43733552,"usd":26.082522074441602}
+{"id":"fill:1795873549597:129.47:0.18914","t":1795873549597,"source":"protocol_buyback","kntq":129.47,"usd":24.4879558}
+{"id":"fill:1795873549597:1391.53:0.18921","t":1795873549597,"source":"protocol_buyback","kntq":1391.53,"usd":263.2913913}
+{"id":"fill:1795877149546:190.39:0.18895","t":1795877149546,"source":"protocol_buyback","kntq":190.39,"usd":35.9741905}
+{"id":"fill:1795877149546:1331.5:0.1891","t":1795877149546,"source":"protocol_buyback","kntq":1331.5,"usd":251.78664999999998}
+{"id":"fill:1795880750989:1524.96:0.18827","t":1795880750989,"source":"protocol_buyback","kntq":1524.96,"usd":287.1042192}
+{"id":"fill:1795884352857:1539.02:0.18654","t":1795884352857,"source":"protocol_buyback","kntq":1539.02,"usd":287.0887908}
+{"id":"fill:1795887956394:795.46:0.18526","t":1795887956394,"source":"protocol_buyback","kntq":795.46,"usd":147.36691960000002}
+{"id":"fill:1795887956394:754.52:0.18556","t":1795887956394,"source":"protocol_buyback","kntq":754.52,"usd":140.0087312}
+{"id":"fill:1795891559408:1548.4:0.18581","t":1795891559408,"source":"protocol_buyback","kntq":1548.4,"usd":287.708204}
+{"id":"fill:1795895160160:1541.17:0.18645","t":1795895160160,"source":"protocol_buyback","kntq":1541.17,"usd":287.3511465}
+{"id":"fill:1795898762745:1492.77:0.19276","t":1795898762745,"source":"protocol_buyback","kntq":1492.77,"usd":287.74634519999995}
+{"id":"ely:0x22ccb959da8fc673fd3240cd0f59592938bfa4b9bab549780becf9ea1738ddca:0","t":1795880394000,"source":"partner:ascend","kntq":351.46462449,"usd":65.81526558199741}
+{"id":"ely:0x22ccb959da8fc673fd3240cd0f59592938bfa4b9bab549780becf9ea1738ddca:1","t":1795880394000,"source":"partner:ascend","kntq":527.19693674,"usd":98.7228983739324}
