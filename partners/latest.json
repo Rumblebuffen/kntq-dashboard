@@ -1,5 +1,5 @@
 {
- "t": 1796232648491,
+ "t": 1796326522155,
  "projects": [
   {
    "burnShare": null,
@@ -60,1682 +60,1689 @@
    "days": [
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 274.60320470359454,
+     "kntqAmount": 268.0060039117231,
      "lockedKntqAmount": 0,
      "time": 1774483200000,
-     "usdValue": 31.638518071206523
+     "usdValue": 30.87841894309074
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 84.4597936468225,
+     "kntqAmount": 82.4306905337341,
      "lockedKntqAmount": 0,
      "time": 1774569600000,
-     "usdValue": 9.62878387584013
+     "usdValue": 9.39745729434951
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1806.1334129044135,
+     "kntqAmount": 1762.7419863742684,
      "lockedKntqAmount": 0,
      "time": 1774828800000,
-     "usdValue": 196.05251286929675
+     "usdValue": 191.3424520579315
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 422.35101190113994,
+     "kntqAmount": 412.2042460133585,
      "lockedKntqAmount": 0,
      "time": 1774915200000,
-     "usdValue": 46.30256105724816
+     "usdValue": 45.19016583665242
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 325.1896490542681,
+     "kntqAmount": 317.3771349484517,
      "lockedKntqAmount": 0,
      "time": 1775001600000,
-     "usdValue": 36.71842175865925
+     "usdValue": 35.83628055654194
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 449.4232947901428,
+     "kntqAmount": 438.6261312265371,
      "lockedKntqAmount": 0,
      "time": 1775088000000,
-     "usdValue": 43.89583834862954
+     "usdValue": 42.8412634035701
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 576.1096544656868,
+     "kntqAmount": 562.2689162530783,
      "lockedKntqAmount": 0,
      "time": 1775174400000,
-     "usdValue": 56.2433790655084
+     "usdValue": 54.892160803838784
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 753.1771982691481,
+     "kntqAmount": 735.0825033648986,
      "lockedKntqAmount": 0,
      "time": 1775260800000,
-     "usdValue": 73.70009856287622
+     "usdValue": 71.92949159153797
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 837.8343415013386,
+     "kntqAmount": 817.7058022616894,
      "lockedKntqAmount": 0,
      "time": 1775347200000,
-     "usdValue": 81.69383341071244
+     "usdValue": 79.73118107003818
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 693.9448436025397,
+     "kntqAmount": 677.2731755618431,
      "lockedKntqAmount": 0,
      "time": 1775433600000,
-     "usdValue": 68.03329767063072
+     "usdValue": 66.39883267685624
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 917.7684178634548,
+     "kntqAmount": 895.7195035413558,
      "lockedKntqAmount": 0,
      "time": 1775520000000,
-     "usdValue": 83.96513658780636
+     "usdValue": 81.94791735620787
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 697.6270371320653,
+     "kntqAmount": 680.8669062852081,
      "lockedKntqAmount": 0,
      "time": 1775606400000,
-     "usdValue": 69.16029579037263
+     "usdValue": 67.49875524627447
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 363.405938276523,
+     "kntqAmount": 354.6752974729808,
      "lockedKntqAmount": 0,
      "time": 1775692800000,
-     "usdValue": 35.495278908686664
+     "usdValue": 34.642523084599155
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 65.21987447078156,
+     "kntqAmount": 63.653000522719566,
      "lockedKntqAmount": 0,
      "time": 1776470400000,
-     "usdValue": 8.054002298396814
+     "usdValue": 7.860509034550639
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 825.6702792943487,
+     "kntqAmount": 805.8339753944545,
      "lockedKntqAmount": 0,
      "time": 1776556800000,
-     "usdValue": 89.45026949628618
+     "usdValue": 87.30127276702008
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1076.557393108206,
+     "kntqAmount": 1050.6936553052383,
      "lockedKntqAmount": 0,
      "time": 1776643200000,
-     "usdValue": 113.38663110942318
+     "usdValue": 110.66257560049294
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1254.6666429508887,
+     "kntqAmount": 1224.5239220043334,
      "lockedKntqAmount": 0,
      "time": 1776729600000,
-     "usdValue": 132.82545980932585
+     "usdValue": 129.63439643633782
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1017.3666733752196,
+     "kntqAmount": 992.9249621779331,
      "lockedKntqAmount": 0,
      "time": 1776816000000,
-     "usdValue": 108.03638490506253
+     "usdValue": 105.44086631009228
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1072.8423079811191,
+     "kntqAmount": 1047.0678231880306,
      "lockedKntqAmount": 0,
      "time": 1776902400000,
-     "usdValue": 118.88449917950396
+     "usdValue": 116.0283602171971
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 803.6949449793455,
+     "kntqAmount": 784.3865871866391,
      "lockedKntqAmount": 0,
      "time": 1776988800000,
-     "usdValue": 97.44682261022706
+     "usdValue": 95.10571280423095
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 994.1506180382821,
+     "kntqAmount": 970.2666606327559,
      "lockedKntqAmount": 0,
      "time": 1777075200000,
-     "usdValue": 127.0181209644516
+     "usdValue": 123.96657592107456
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 892.9823091796335,
+     "kntqAmount": 871.5288683736313,
      "lockedKntqAmount": 0,
      "time": 1777161600000,
-     "usdValue": 113.5374855955048
+     "usdValue": 110.80980588511594
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 906.1264577240843,
+     "kntqAmount": 884.3572355080307,
      "lockedKntqAmount": 0,
      "time": 1777248000000,
-     "usdValue": 116.63763062240594
+     "usdValue": 113.83547152184221
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1167.3023963345988,
+     "kntqAmount": 1139.2585564902517,
      "lockedKntqAmount": 0,
      "time": 1777334400000,
-     "usdValue": 141.95881948076857
+     "usdValue": 138.54833183805314
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1037.555452688505,
+     "kntqAmount": 1012.6287164492992,
      "lockedKntqAmount": 0,
      "time": 1777420800000,
-     "usdValue": 122.04131881148746
+     "usdValue": 119.10933888076073
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 311.91976301027904,
+     "kntqAmount": 304.42605109328616,
      "lockedKntqAmount": 0,
      "time": 1777507200000,
-     "usdValue": 35.99744024274294
+     "usdValue": 35.13262025081639
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 165.57213863043995,
+     "kntqAmount": 161.59435313713655,
      "lockedKntqAmount": 0,
      "time": 1777593600000,
-     "usdValue": 19.09015299702633
+     "usdValue": 18.631521887440883
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 171.84319233257858,
+     "kntqAmount": 167.71474799866087,
      "lockedKntqAmount": 0,
      "time": 1777680000000,
-     "usdValue": 20.028825848483645
+     "usdValue": 19.547643606308082
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 211.67408428069288,
+     "kntqAmount": 206.58872324879022,
      "lockedKntqAmount": 0,
      "time": 1777766400000,
-     "usdValue": 24.459450573177175
+     "usdValue": 23.871824850220737
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 174.191818938193,
+     "kntqAmount": 170.0069500577406,
      "lockedKntqAmount": 0,
      "time": 1777852800000,
-     "usdValue": 19.935502910736563
+     "usdValue": 19.45656270415366
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 136.06504482322526,
+     "kntqAmount": 132.79615208607487,
      "lockedKntqAmount": 0,
      "time": 1777939200000,
-     "usdValue": 16.525747363394068
+     "usdValue": 16.128724780537723
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 8148.4836080759615,
+     "kntqAmount": 7952.720479347091,
      "lockedKntqAmount": 0,
      "time": 1778025600000,
-     "usdValue": 1438.2528253639402
+     "usdValue": 1403.6995407850363
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 898.249960981483,
+     "kntqAmount": 876.6699675495712,
      "lockedKntqAmount": 0,
      "time": 1778198400000,
-     "usdValue": 160.23896324198012
+     "usdValue": 156.38930454506246
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 318.20372354184053,
+     "kntqAmount": 310.5590427042931,
      "lockedKntqAmount": 0,
      "time": 1778284800000,
-     "usdValue": 58.41964528434464
+     "usdValue": 57.01614334580488
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1027.456483189164,
+     "kntqAmount": 1002.7723694992836,
      "lockedKntqAmount": 0,
      "time": 1778371200000,
-     "usdValue": 187.4712202837251
+     "usdValue": 182.96732061422244
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 949.385153757294,
+     "kntqAmount": 926.57666361269,
      "lockedKntqAmount": 0,
      "time": 1778457600000,
-     "usdValue": 153.1582592722348
+     "usdValue": 149.47871084728806
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1740.4443127317127,
+     "kntqAmount": 1698.631033055842,
      "lockedKntqAmount": 0,
      "time": 1778544000000,
-     "usdValue": 262.61943651668986
+     "usdValue": 256.310139593448
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 6.609962061821343,
+     "kntqAmount": 6.451161122132539,
      "lockedKntqAmount": 0,
      "time": 1778630400000,
-     "usdValue": 0.9069046417794552
+     "usdValue": 0.8851167240916141
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 489.13635987610695,
+     "kntqAmount": 477.38511034429285,
      "lockedKntqAmount": 0,
      "time": 1778716800000,
-     "usdValue": 76.43419870240884
+     "usdValue": 74.59790638109423
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 19.621295168018044,
+     "kntqAmount": 19.149903640888144,
      "lockedKntqAmount": 0,
      "time": 1778803200000,
-     "usdValue": 3.17423051290823
+     "usdValue": 3.097971257026842
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 336.62426722420145,
+     "kntqAmount": 328.53704229653994,
      "lockedKntqAmount": 0,
      "time": 1778889600000,
-     "usdValue": 47.17171736241094
+     "usdValue": 46.03844110850435
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1612.9231726370488,
+     "kntqAmount": 1574.1735227805057,
      "lockedKntqAmount": 0,
      "time": 1778976000000,
-     "usdValue": 241.3683882001887
+     "usdValue": 235.56963678544903
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1019.0899432778323,
+     "kntqAmount": 994.6068314072419,
      "lockedKntqAmount": 0,
      "time": 1779062400000,
-     "usdValue": 162.6044932871943
+     "usdValue": 158.69800394729734
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1170.6173697495788,
+     "kntqAmount": 1142.4938893734982,
      "lockedKntqAmount": 0,
      "time": 1779148800000,
-     "usdValue": 193.24807905030016
+     "usdValue": 188.60539331939478
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1445.494948665742,
+     "kntqAmount": 1410.7676757984163,
      "lockedKntqAmount": 0,
      "time": 1779235200000,
-     "usdValue": 265.8642918426386
+     "usdValue": 259.4770389386974
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2642.833202464554,
+     "kntqAmount": 2579.3404937217597,
      "lockedKntqAmount": 0,
      "time": 1779408000000,
-     "usdValue": 520.7534741264726
+     "usdValue": 508.2426396823326
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 34.14106191933812,
+     "kntqAmount": 33.32084046208052,
      "lockedKntqAmount": 0,
      "time": 1779494400000,
-     "usdValue": 6.156261659595978
+     "usdValue": 6.008360638777619
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 5.746453538502028,
+     "kntqAmount": 5.60839794706937,
      "lockedKntqAmount": 0,
      "time": 1779580800000,
-     "usdValue": 1.110945600135083
+     "usdValue": 1.084255703340731
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1524.179144320527,
+     "kntqAmount": 1487.5615241120558,
      "lockedKntqAmount": 0,
      "time": 1779667200000,
-     "usdValue": 305.5119242489431
+     "usdValue": 298.1721573632768
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 55.847018213807374,
+     "kntqAmount": 54.505322317790885,
      "lockedKntqAmount": 0,
      "time": 1779753600000,
-     "usdValue": 10.876092869221829
+     "usdValue": 10.614800330532246
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 190.01184466652668,
+     "kntqAmount": 185.44690780261777,
      "lockedKntqAmount": 0,
      "time": 1779840000000,
-     "usdValue": 37.31535450725526
+     "usdValue": 36.418872302796096
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 472.8033917655508,
+     "kntqAmount": 461.4445333941709,
      "lockedKntqAmount": 0,
      "time": 1779926400000,
-     "usdValue": 86.35915176554377
+     "usdValue": 84.28441755030418
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 373.64646655017873,
+     "kntqAmount": 364.6698023205477,
      "lockedKntqAmount": 0,
      "time": 1780012800000,
-     "usdValue": 70.74486190347261
+     "usdValue": 69.04525297329207
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 647.7059190206705,
+     "kntqAmount": 632.1451173669707,
      "lockedKntqAmount": 0,
      "time": 1780099200000,
-     "usdValue": 140.56800788308718
+     "usdValue": 137.1909337738499
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3418.2272176637125,
+     "kntqAmount": 3336.106066413826,
      "lockedKntqAmount": 0,
      "time": 1780185600000,
-     "usdValue": 847.7927822153431
+     "usdValue": 827.4249965581762
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1111.6264976979776,
+     "kntqAmount": 1084.920242689795,
      "lockedKntqAmount": 0,
      "time": 1780272000000,
-     "usdValue": 400.0056224226195
+     "usdValue": 390.39569302704683
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 611.8299294173056,
+     "kntqAmount": 597.1310299663712,
      "lockedKntqAmount": 0,
      "time": 1780444800000,
-     "usdValue": 197.9302982847158
+     "usdValue": 193.1751246443035
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 141.04999542578176,
+     "kntqAmount": 137.66134181366954,
      "lockedKntqAmount": 0,
      "time": 1780531200000,
-     "usdValue": 34.03052164989817
+     "usdValue": 33.21295586577399
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 961.2685965116718,
+     "kntqAmount": 938.1746127653673,
      "lockedKntqAmount": 0,
      "time": 1780617600000,
-     "usdValue": 215.18057131566758
+     "usdValue": 210.0109687357874
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 566.4391084333156,
+     "kntqAmount": 552.8307001165342,
      "lockedKntqAmount": 0,
      "time": 1780704000000,
-     "usdValue": 125.36594048748479
+     "usdValue": 122.3540882305147
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 537.775954730618,
+     "kntqAmount": 524.856163942933,
      "lockedKntqAmount": 0,
      "time": 1780790400000,
-     "usdValue": 126.22769169125323
+     "usdValue": 123.19513630472558
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1350.5027658605738,
+     "kntqAmount": 1318.057631340105,
      "lockedKntqAmount": 0,
      "time": 1780876800000,
-     "usdValue": 336.08443018360504
+     "usdValue": 328.01017456325934
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 275.08908437896275,
+     "kntqAmount": 268.4802105777302,
      "lockedKntqAmount": 0,
      "time": 1780963200000,
-     "usdValue": 65.13783537528849
+     "usdValue": 63.572932374311165
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 416.87726717786177,
+     "kntqAmount": 406.8620051924542,
      "lockedKntqAmount": 0,
      "time": 1781049600000,
-     "usdValue": 96.18670049675812
+     "usdValue": 93.87586447658255
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 848.9300513115893,
+     "kntqAmount": 828.5349433491695,
      "lockedKntqAmount": 0,
      "time": 1781136000000,
-     "usdValue": 179.29112349623216
+     "usdValue": 174.98374644583834
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1041.723942242735,
+     "kntqAmount": 1016.6970601854287,
      "lockedKntqAmount": 0,
      "time": 1781222400000,
-     "usdValue": 227.52283247008097
+     "usdValue": 222.05671341236408
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 572.6002459106924,
+     "kntqAmount": 558.8438194340775,
      "lockedKntqAmount": 0,
      "time": 1781308800000,
-     "usdValue": 120.02754738740586
+     "usdValue": 117.14394727966024
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 334.6008094501745,
+     "kntqAmount": 326.5621970550708,
      "lockedKntqAmount": 0,
      "time": 1781395200000,
-     "usdValue": 69.87644703773763
+     "usdValue": 68.19770132816693
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1412.6516476274003,
+     "kntqAmount": 1378.7134181794756,
      "lockedKntqAmount": 0,
      "time": 1781481600000,
-     "usdValue": 322.1390757596127
+     "usdValue": 314.3998501085938
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 4028.121539016934,
+     "kntqAmount": 3931.347990304562,
      "lockedKntqAmount": 0,
      "time": 1781568000000,
-     "usdValue": 981.0715583081928
+     "usdValue": 957.5018185874218
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 598.2486140698244,
+     "kntqAmount": 583.8759987365927,
      "lockedKntqAmount": 0,
      "time": 1781654400000,
-     "usdValue": 138.90792001954202
+     "usdValue": 135.57072866760825
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2787.8077067335416,
+     "kntqAmount": 2720.8320600716615,
      "lockedKntqAmount": 0,
      "time": 1781740800000,
-     "usdValue": 561.3401916685691
+     "usdValue": 547.8542822051947
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 551.2956503763387,
+     "kntqAmount": 538.051055852601,
      "lockedKntqAmount": 0,
      "time": 1781827200000,
-     "usdValue": 108.2527281464186
+     "usdValue": 105.65201201631858
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 623.8058017243244,
+     "kntqAmount": 608.8191880992146,
      "lockedKntqAmount": 0,
      "time": 1781913600000,
-     "usdValue": 121.30886308667202
+     "usdValue": 118.39448002810482
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1070.9908024829508,
+     "kntqAmount": 1045.2607991574105,
      "lockedKntqAmount": 0,
      "time": 1782000000000,
-     "usdValue": 203.05754281063412
+     "usdValue": 198.17918975691884
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 685.0295552660708,
+     "kntqAmount": 668.5720724434113,
      "lockedKntqAmount": 0,
      "time": 1782086400000,
-     "usdValue": 126.22957411341257
+     "usdValue": 123.1969735026605
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1091.0571750913878,
+     "kntqAmount": 1064.8450874820705,
      "lockedKntqAmount": 0,
      "time": 1782172800000,
-     "usdValue": 181.34203817700634
+     "usdValue": 176.98538895598847
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1266.4847188594802,
+     "kntqAmount": 1236.0580747160827,
      "lockedKntqAmount": 0,
      "time": 1782259200000,
-     "usdValue": 203.52603204233833
+     "usdValue": 198.63642377572882
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1535.9535035488157,
+     "kntqAmount": 1499.0530104142674,
      "lockedKntqAmount": 0,
      "time": 1782345600000,
-     "usdValue": 245.97366107464634
+     "usdValue": 240.0642703471319
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 194.16534564465277,
+     "kntqAmount": 189.5006230554771,
      "lockedKntqAmount": 0,
      "time": 1782432000000,
-     "usdValue": 31.39974594390386
+     "usdValue": 30.645383193369753
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1149.0858638269856,
+     "kntqAmount": 1121.479666809182,
      "lockedKntqAmount": 0,
      "time": 1782518400000,
-     "usdValue": 192.61161103206143
+     "usdValue": 187.98421611802198
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 735.7150907587645,
+     "kntqAmount": 718.0399140084259,
      "lockedKntqAmount": 0,
      "time": 1782604800000,
-     "usdValue": 121.41731271609663
+     "usdValue": 118.50032421094737
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1001.7681454937547,
+     "kntqAmount": 977.7011809080481,
      "lockedKntqAmount": 0,
      "time": 1782691200000,
-     "usdValue": 163.45481177575908
+     "usdValue": 159.52789397140864
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 10782.023060657422,
+     "kntqAmount": 10522.990500747848,
      "lockedKntqAmount": 0,
      "time": 1782777600000,
-     "usdValue": 1785.763620342245
+     "usdValue": 1742.8615676042466
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 412.58512187077457,
+     "kntqAmount": 402.6729764693461,
      "lockedKntqAmount": 0,
      "time": 1782864000000,
-     "usdValue": 65.22123326936624
+     "usdValue": 63.654326676866944
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1022.2221393342119,
+     "kntqAmount": 997.663778063944,
      "lockedKntqAmount": 0,
      "time": 1782950400000,
-     "usdValue": 159.32830619179953
+     "usdValue": 155.50052556225208
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1985.1224088945282,
+     "kntqAmount": 1937.4308637719694,
      "lockedKntqAmount": 0,
      "time": 1783036800000,
-     "usdValue": 337.62739596768336
+     "usdValue": 329.5160713877691
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 58.63447701979716,
+     "kntqAmount": 57.22581385927976,
      "lockedKntqAmount": 0,
      "time": 1783123200000,
-     "usdValue": 9.887330743592218
+     "usdValue": 9.649792706548808
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1005.1364116237708,
+     "kntqAmount": 980.9885261762549,
      "lockedKntqAmount": 0,
      "time": 1783209600000,
-     "usdValue": 161.48192909540901
+     "usdValue": 157.60240878299652
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2207.6569656105075,
+     "kntqAmount": 2154.61914219025,
      "lockedKntqAmount": 0,
      "time": 1783296000000,
-     "usdValue": 361.39194406370353
+     "usdValue": 352.70968843552726
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 25.757451685221554,
+     "kntqAmount": 25.1386421529812,
      "lockedKntqAmount": 0,
      "time": 1783382400000,
-     "usdValue": 4.154974197818684
+     "usdValue": 4.055153079206312
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2699.688202421349,
+     "kntqAmount": 2634.8295815394677,
      "lockedKntqAmount": 0,
      "time": 1783468800000,
-     "usdValue": 413.6905012615188
+     "usdValue": 403.7517996886145
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 423.53427671467585,
+     "kntqAmount": 413.3590834981847,
      "lockedKntqAmount": 0,
      "time": 1783555200000,
-     "usdValue": 62.94657480403007
+     "usdValue": 61.434315711529734
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1058.2775755014875,
+     "kntqAmount": 1032.8530009170277,
      "lockedKntqAmount": 0,
      "time": 1783641600000,
-     "usdValue": 149.4296720311977
+     "usdValue": 145.83970099747506
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 934.6788625033474,
+     "kntqAmount": 912.2236834441358,
      "lockedKntqAmount": 0,
      "time": 1783728000000,
-     "usdValue": 126.88244995547966
+     "usdValue": 123.83416433833108
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1243.2095419167995,
+     "kntqAmount": 1213.34207193134,
      "lockedKntqAmount": 0,
      "time": 1783814400000,
-     "usdValue": 168.49692584433856
+     "usdValue": 164.44887384214857
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1702.1464190395589,
+     "kntqAmount": 1661.2532265668422,
      "lockedKntqAmount": 0,
      "time": 1783900800000,
-     "usdValue": 220.44777424994052
+     "usdValue": 215.15162982796335
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3444.164532262181,
+     "kntqAmount": 3361.420250366049,
      "lockedKntqAmount": 0,
      "time": 1783987200000,
-     "usdValue": 420.0715568498597
+     "usdValue": 409.9795536975881
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 67.37489863505387,
+     "kntqAmount": 65.75625133955995,
      "lockedKntqAmount": 0,
      "time": 1784073600000,
-     "usdValue": 8.175260767891627
+     "usdValue": 7.978854331667017
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1343.6746367465735,
+     "kntqAmount": 1311.3935445170405,
      "lockedKntqAmount": 0,
      "time": 1784160000000,
-     "usdValue": 160.86861073099996
+     "usdValue": 157.00382507692373
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2546.1851983492406,
+     "kntqAmount": 2485.014408208855,
      "lockedKntqAmount": 0,
      "time": 1784246400000,
-     "usdValue": 292.36263451636154
+     "usdValue": 285.33877255514784
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1648.3603300400382,
+     "kntqAmount": 1608.7593206986958,
      "lockedKntqAmount": 0,
      "time": 1784419200000,
-     "usdValue": 183.87203985745467
+     "usdValue": 179.4546086469924
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1170.2701344031716,
+     "kntqAmount": 1142.1549961777398,
      "lockedKntqAmount": 0,
      "time": 1784505600000,
-     "usdValue": 132.9854840470154
+     "usdValue": 129.79057617400147
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3882.3576364064747,
+     "kntqAmount": 3789.0859905024327,
      "lockedKntqAmount": 0,
      "time": 1784592000000,
-     "usdValue": 510.15996285754915
+     "usdValue": 497.9036320744551
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1215.8195844842612,
+     "kntqAmount": 1186.6101441421858,
      "lockedKntqAmount": 0,
      "time": 1784678400000,
-     "usdValue": 141.55568574625045
+     "usdValue": 138.15488318421524
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 532.841382397744,
+     "kntqAmount": 520.0401421729964,
      "lockedKntqAmount": 0,
      "time": 1784764800000,
-     "usdValue": 55.696907960237276
+     "usdValue": 54.35881838587603
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2091.807762807422,
+     "kntqAmount": 2041.5531569147788,
      "lockedKntqAmount": 0,
      "time": 1784851200000,
-     "usdValue": 226.3207562360994
+     "usdValue": 220.88351644179562
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 670.5659956751404,
+     "kntqAmount": 654.455992434482,
      "lockedKntqAmount": 0,
      "time": 1784937600000,
-     "usdValue": 72.45649988918703
+     "usdValue": 70.71576973652498
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 483.65179007008703,
+     "kntqAmount": 472.0323045076935,
      "lockedKntqAmount": 0,
      "time": 1785024000000,
-     "usdValue": 57.18840475763199
+     "usdValue": 55.81448273964188
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2440.0843989043997,
+     "kntqAmount": 2381.4626259135816,
      "lockedKntqAmount": 0,
      "time": 1785110400000,
-     "usdValue": 293.5453252979178
+     "usdValue": 286.49304979881754
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3994.8602232450276,
+     "kntqAmount": 3898.8857605410867,
      "lockedKntqAmount": 0,
      "time": 1785196800000,
-     "usdValue": 419.1806832251008
+     "usdValue": 409.1100828535762
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 6367.321995659323,
+     "kntqAmount": 6214.350358794394,
      "lockedKntqAmount": 0,
      "time": 1785283200000,
-     "usdValue": 651.1532287878014
+     "usdValue": 635.5096072895549
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1457.2060227949248,
+     "kntqAmount": 1422.197397393487,
      "lockedKntqAmount": 0,
      "time": 1785369600000,
-     "usdValue": 133.16152645143217
+     "usdValue": 129.9623892501732
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1150.5997100134796,
+     "kntqAmount": 1122.9571436194663,
      "lockedKntqAmount": 0,
      "time": 1785456000000,
-     "usdValue": 104.96891238860515
+     "usdValue": 102.44708824354657
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1766.2538080839618,
+     "kntqAmount": 1723.820468553511,
      "lockedKntqAmount": 0,
      "time": 1785542400000,
-     "usdValue": 160.68184924627428
+     "usdValue": 156.82155044083572
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 647.4265486160673,
+     "kntqAmount": 631.8724586926855,
      "lockedKntqAmount": 0,
      "time": 1785628800000,
-     "usdValue": 59.18525543079967
+     "usdValue": 57.76336010216852
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1436.336928666257,
+     "kntqAmount": 1401.8296725203597,
      "lockedKntqAmount": 0,
      "time": 1785715200000,
-     "usdValue": 137.01565556084165
+     "usdValue": 133.72392488952462
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1999.7824853721543,
+     "kntqAmount": 1951.7387394504406,
      "lockedKntqAmount": 0,
      "time": 1785801600000,
-     "usdValue": 197.8764171516147
+     "usdValue": 193.12253797771945
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 6996.8588459967095,
+     "kntqAmount": 6828.76291001065,
      "lockedKntqAmount": 0,
      "time": 1785888000000,
-     "usdValue": 723.9236333594996
+     "usdValue": 706.5317403100038
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 4616.197489754906,
+     "kntqAmount": 4505.2957187150605,
      "lockedKntqAmount": 0,
      "time": 1785974400000,
-     "usdValue": 447.5466708222991
+     "usdValue": 436.79459218455975
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 657.3006894738497,
+     "kntqAmount": 641.509378393649,
      "lockedKntqAmount": 0,
      "time": 1786060800000,
-     "usdValue": 64.70416060426109
+     "usdValue": 63.149676416661876
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 156.00692898013233,
+     "kntqAmount": 152.25894273024105,
      "lockedKntqAmount": 0,
      "time": 1786147200000,
-     "usdValue": 15.257933194489565
+     "usdValue": 14.891369195130347
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1375.3080266138613,
+     "kntqAmount": 1342.266958458675,
      "lockedKntqAmount": 0,
      "time": 1786233600000,
-     "usdValue": 131.51790095670927
+     "usdValue": 128.3582510128078
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3363.801616083759,
+     "kntqAmount": 3282.988011926154,
      "lockedKntqAmount": 0,
      "time": 1786320000000,
-     "usdValue": 317.4664133475733
+     "usdValue": 309.83944600831785
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1384.2716114733314,
+     "kntqAmount": 1351.015197800977,
      "lockedKntqAmount": 0,
      "time": 1786406400000,
-     "usdValue": 132.86117111019226
+     "usdValue": 129.66924979156371
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3178.864237127076,
+     "kntqAmount": 3102.493658403994,
      "lockedKntqAmount": 0,
      "time": 1786492800000,
-     "usdValue": 335.22560227140195
+     "usdValue": 327.1719795500371
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 4.111866044504131,
+     "kntqAmount": 4.013080577108904,
      "lockedKntqAmount": 0,
      "time": 1786579200000,
-     "usdValue": 0.4805537846211978
+     "usdValue": 0.4690087270467176
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1140.8950233355383,
+     "kntqAmount": 1113.4856070488067,
      "lockedKntqAmount": 0,
      "time": 1786665600000,
-     "usdValue": 135.20968255183993
+     "usdValue": 131.96133945343178
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1491.9645307798767,
+     "kntqAmount": 1456.120850096946,
      "lockedKntqAmount": 0,
      "time": 1786752000000,
-     "usdValue": 193.9702042091746
+     "usdValue": 189.31016979264444
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2085.197384396264,
+     "kntqAmount": 2035.1015894458887,
      "lockedKntqAmount": 0,
      "time": 1786838400000,
-     "usdValue": 275.04771076510315
+     "usdValue": 268.4398309436692
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 8428.075510526138,
+     "kntqAmount": 8225.595330107226,
      "lockedKntqAmount": 0,
      "time": 1786924800000,
-     "usdValue": 1051.9044803962977
+     "usdValue": 1026.6330161446908
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 7.548413465660176,
+     "kntqAmount": 7.367066713546419,
      "lockedKntqAmount": 0,
      "time": 1787011200000,
-     "usdValue": 0.9963905774671433
+     "usdValue": 0.9724528061881273
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 6512.191163546246,
+     "kntqAmount": 6355.739119414647,
      "lockedKntqAmount": 0,
      "time": 1787097600000,
-     "usdValue": 832.0090696330278
+     "usdValue": 812.0204795546565
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 7897.6464561824505,
+     "kntqAmount": 7707.909561047208,
      "lockedKntqAmount": 0,
      "time": 1787184000000,
-     "usdValue": 1111.2088074194055
+     "usdValue": 1084.512587205389
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3924.0466954421363,
+     "kntqAmount": 3829.7734913313016,
      "lockedKntqAmount": 0,
      "time": 1787270400000,
-     "usdValue": 620.3474800622101
+     "usdValue": 605.4439508367616
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 3635.4741378097046,
+     "kntqAmount": 3548.1337410118067,
      "lockedKntqAmount": 0,
      "time": 1787356800000,
-     "usdValue": 609.2163236710473
+     "usdValue": 594.5802147542491
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 144.39994218500414,
+     "kntqAmount": 140.9308078245462,
      "lockedKntqAmount": 0,
      "time": 1787443200000,
-     "usdValue": 30.310964428065198
+     "usdValue": 29.58275909359701
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 6746.63830747014,
+     "kntqAmount": 6584.553791258631,
      "lockedKntqAmount": 0,
      "time": 1787529600000,
-     "usdValue": 1382.287216016661
+     "usdValue": 1349.0784764247755
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1059.9937674653845,
+     "kntqAmount": 1034.527962251459,
      "lockedKntqAmount": 0,
      "time": 1787616000000,
-     "usdValue": 232.87482194629925
+     "usdValue": 227.2801240934124
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1020.7199509291319,
+     "kntqAmount": 996.1976789628699,
      "lockedKntqAmount": 0,
      "time": 1787702400000,
-     "usdValue": 208.8516118427086
+     "usdValue": 203.83405925981148
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2026.585806589959,
+     "kntqAmount": 1977.8981246582716,
      "lockedKntqAmount": 0,
      "time": 1787788800000,
-     "usdValue": 389.9144809463081
+     "usdValue": 380.54698603583284
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 372.7667204027468,
+     "kntqAmount": 363.8111916219419,
      "lockedKntqAmount": 0,
      "time": 1787875200000,
-     "usdValue": 68.22481264259505
+     "usdValue": 66.58574660009626
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1672.752572251796,
+     "kntqAmount": 1632.5655518338217,
      "lockedKntqAmount": 0,
      "time": 1787961600000,
-     "usdValue": 313.9229326505847
+     "usdValue": 306.3810956130145
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1048.936361794066,
+     "kntqAmount": 1023.7362050656693,
      "lockedKntqAmount": 0,
      "time": 1788048000000,
-     "usdValue": 196.7785524083883
+     "usdValue": 192.05104887042634
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 210.53578519546866,
+     "kntqAmount": 205.47777121377445,
      "lockedKntqAmount": 0,
      "time": 1788134400000,
-     "usdValue": 37.40178119179405
+     "usdValue": 36.5032226306795
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2461.42896397503,
+     "kntqAmount": 2402.2943987837784,
      "lockedKntqAmount": 0,
      "time": 1788220800000,
-     "usdValue": 434.63873263007656
+     "usdValue": 424.1967605701358
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1375.1643860928655,
+     "kntqAmount": 1342.1267688273358,
      "lockedKntqAmount": 0,
      "time": 1788307200000,
-     "usdValue": 246.28231539852956
+     "usdValue": 240.36550940959407
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 2.7437421256867385,
+     "kntqAmount": 2.67782513195096,
      "lockedKntqAmount": 0,
      "time": 1788393600000,
-     "usdValue": 0.5412580091342228
+     "usdValue": 0.5282545637799658
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 589.2625463461982,
+     "kntqAmount": 575.1058166693853,
      "lockedKntqAmount": 0,
      "time": 1788480000000,
-     "usdValue": 119.41045462289887
+     "usdValue": 116.54167985151105
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 458.11292178638075,
+     "kntqAmount": 447.1069944024019,
      "lockedKntqAmount": 0,
      "time": 1788566400000,
-     "usdValue": 92.43489644680011
+     "usdValue": 90.21419558974489
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 407.91659676374485,
+     "kntqAmount": 398.1166102774544,
      "lockedKntqAmount": 0,
      "time": 1788652800000,
-     "usdValue": 86.29165180006885
+     "usdValue": 84.21853923679126
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 640.1729104804505,
+     "kntqAmount": 624.7930854834519,
      "lockedKntqAmount": 0,
      "time": 1788739200000,
-     "usdValue": 148.58278175767146
+     "usdValue": 145.01315682729881
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 598.6299900618014,
+     "kntqAmount": 584.2482123664663,
      "lockedKntqAmount": 0,
      "time": 1788825600000,
-     "usdValue": 127.18123414149166
+     "usdValue": 124.12577038790914
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 571.7513096141407,
+     "kntqAmount": 558.015278395527,
      "lockedKntqAmount": 0,
      "time": 1788912000000,
-     "usdValue": 125.85002179838547
+     "usdValue": 122.82653973683588
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 905.1397097972439,
+     "kntqAmount": 883.3941936927463,
      "lockedKntqAmount": 0,
      "time": 1788998400000,
-     "usdValue": 185.22931989901755
+     "usdValue": 180.77928073347096
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 1037.7677908499768,
+     "kntqAmount": 1012.8359532956262,
      "lockedKntqAmount": 0,
      "time": 1789084800000,
-     "usdValue": 208.43042006487403
+     "usdValue": 203.42298639786236
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 581.9243892953289,
+     "kntqAmount": 567.9439550683783,
      "lockedKntqAmount": 0,
      "time": 1789171200000,
-     "usdValue": 118.44031627147137
+     "usdValue": 115.59484857513088
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 860.3384394733408,
+     "kntqAmount": 839.669250851535,
      "lockedKntqAmount": 0,
      "time": 1789257600000,
-     "usdValue": 176.9071346336277
+     "usdValue": 172.65703168980943
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 557.2307101641481,
+     "kntqAmount": 543.8435288808197,
      "lockedKntqAmount": 0,
      "time": 1789344000000,
-     "usdValue": 114.1508841768954
+     "usdValue": 111.40846788099854
     },
     {
-     "burnedKntqAmount": 69252.72857359692,
-     "kntqAmount": 969.1667434197565,
+     "burnedKntqAmount": 67588.9673794108,
+     "kntqAmount": 945.8830107552171,
      "lockedKntqAmount": 0,
      "time": 1789430400000,
-     "usdValue": 193.8213891663375
+     "usdValue": 189.1649299546907
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 643.5586632825878,
+     "kntqAmount": 628.0974973154739,
      "lockedKntqAmount": 0,
      "time": 1789516800000,
-     "usdValue": 126.22455218376945
+     "usdValue": 123.19207222229475
     },
     {
-     "burnedKntqAmount": 4515.3377513861615,
-     "kntqAmount": 3374.0737869069676,
+     "burnedKntqAmount": 4406.859083698487,
+     "kntqAmount": 3293.013399127291,
      "lockedKntqAmount": 0,
      "time": 1789603200000,
-     "usdValue": 704.6883680610755
+     "usdValue": 687.7585923695893
     },
     {
-     "burnedKntqAmount": 3931.3380915687767,
-     "kntqAmount": 3934.091955877105,
+     "burnedKntqAmount": 3836.8897154152396,
+     "kntqAmount": 3839.577419549599,
      "lockedKntqAmount": 0,
      "time": 1789689600000,
-     "usdValue": 945.8283295303617
+     "usdValue": 923.1052902588887
     },
     {
-     "burnedKntqAmount": 940.2949958326309,
-     "kntqAmount": 940.953663349512,
+     "burnedKntqAmount": 917.7048920580023,
+     "kntqAmount": 918.3477354264776,
      "lockedKntqAmount": 0,
      "time": 1789776000000,
-     "usdValue": 267.58175965047104
+     "usdValue": 261.1532454655696
     },
     {
-     "burnedKntqAmount": 592.57669315328,
-     "kntqAmount": 592.9917873507165,
+     "burnedKntqAmount": 578.3403428035632,
+     "kntqAmount": 578.745464576348,
      "lockedKntqAmount": 0,
      "time": 1789862400000,
-     "usdValue": 177.79722571446672
+     "usdValue": 173.52573879011666
     },
     {
-     "burnedKntqAmount": 980.0202033527036,
-     "kntqAmount": 980.7066979717534,
+     "burnedKntqAmount": 956.4757218941307,
+     "kntqAmount": 957.1457238329539,
      "lockedKntqAmount": 0,
      "time": 1789948800000,
-     "usdValue": 312.1582652767875
+     "usdValue": 304.65882346547977
     },
     {
-     "burnedKntqAmount": 509.5906181983167,
-     "kntqAmount": 509.9475814470404,
+     "burnedKntqAmount": 497.3479656279034,
+     "kntqAmount": 497.6963530181273,
      "lockedKntqAmount": 0,
      "time": 1790035200000,
-     "usdValue": 157.32483605892142
+     "usdValue": 153.54518776913082
     },
     {
-     "burnedKntqAmount": 833.628986002856,
-     "kntqAmount": 834.2129349749011,
+     "burnedKntqAmount": 813.6014782666615,
+     "kntqAmount": 814.1713981649202,
      "lockedKntqAmount": 0,
      "time": 1790121600000,
-     "usdValue": 283.4170958750787
+     "usdValue": 276.60814587992047
     },
     {
-     "burnedKntqAmount": 457.08494438896867,
-     "kntqAmount": 457.4051279148075,
+     "burnedKntqAmount": 446.103713633376,
+     "kntqAmount": 446.41620491464516,
      "lockedKntqAmount": 0,
      "time": 1790208000000,
-     "usdValue": 149.9787732242938
+     "usdValue": 146.37561031675523
     },
     {
-     "burnedKntqAmount": 434.1659793693192,
-     "kntqAmount": 434.47010837981816,
+     "burnedKntqAmount": 423.73536496337806,
+     "kntqAmount": 424.03218743078315,
      "lockedKntqAmount": 0,
      "time": 1790294400000,
-     "usdValue": 137.8408207671892
+     "usdValue": 134.52926592609012
     },
     {
-     "burnedKntqAmount": 1053.8463478218043,
-     "kntqAmount": 1054.58455688922,
+     "burnedKntqAmount": 1028.5282312038091,
+     "kntqAmount": 1029.2487051779678,
      "lockedKntqAmount": 0,
      "time": 1790380800000,
-     "usdValue": 339.9210553767405
+     "usdValue": 331.75462680892474
     },
     {
-     "burnedKntqAmount": 380.4587303413084,
-     "kntqAmount": 380.7252379645833,
+     "burnedKntqAmount": 371.3184049769656,
+     "kntqAmount": 371.5785098916297,
      "lockedKntqAmount": 0,
      "time": 1790467200000,
-     "usdValue": 122.84506036756187
+     "usdValue": 119.89377095923486
     },
     {
-     "burnedKntqAmount": 554.9829502680968,
-     "kntqAmount": 555.371710377928,
+     "burnedKntqAmount": 541.6497702604714,
+     "kntqAmount": 542.0291906085646,
      "lockedKntqAmount": 0,
      "time": 1790553600000,
-     "usdValue": 176.02180357234434
+     "usdValue": 171.79297025203564
     },
     {
-     "burnedKntqAmount": 697.9608287016299,
-     "kntqAmount": 698.4497434204351,
+     "burnedKntqAmount": 681.1926786839497,
+     "kntqAmount": 681.6698474780358,
      "lockedKntqAmount": 0,
      "time": 1790640000000,
-     "usdValue": 206.59437976135615
+     "usdValue": 201.63105601854343
     },
     {
-     "burnedKntqAmount": 540.8145148017844,
-     "kntqAmount": 541.1933500823079,
+     "burnedKntqAmount": 527.8217241708192,
+     "kntqAmount": 528.1914581285255,
      "lockedKntqAmount": 0,
      "time": 1790726400000,
-     "usdValue": 161.61925986602952
+     "usdValue": 157.73644025246844
     },
     {
-     "burnedKntqAmount": 812.7312301623031,
-     "kntqAmount": 813.3005405152663,
+     "burnedKntqAmount": 793.2057802645394,
+     "kntqAmount": 793.7614132290124,
      "lockedKntqAmount": 0,
      "time": 1790812800000,
-     "usdValue": 279.7097851156537
+     "usdValue": 272.9899013551892
     },
     {
-     "burnedKntqAmount": 742.4686216141671,
-     "kntqAmount": 742.9887136625199,
+     "burnedKntqAmount": 724.6311947576969,
+     "kntqAmount": 725.1387918620196,
      "lockedKntqAmount": 0,
      "time": 1790899200000,
-     "usdValue": 237.68646570416357
+     "usdValue": 231.97617058414417
     },
     {
-     "burnedKntqAmount": 478.86848739015306,
-     "kntqAmount": 479.2039301112537,
+     "burnedKntqAmount": 467.3639182150678,
+     "kntqAmount": 467.69130209727894,
      "lockedKntqAmount": 0,
      "time": 1790985600000,
-     "usdValue": 144.2210758371432
+     "usdValue": 140.75623864871946
     },
     {
-     "burnedKntqAmount": 936.0233294449703,
-     "kntqAmount": 936.6790047145462,
+     "burnedKntqAmount": 913.5358502588118,
+     "kntqAmount": 914.1757732671848,
      "lockedKntqAmount": 0,
      "time": 1791072000000,
-     "usdValue": 294.86085567579045
+     "usdValue": 287.7769752358083
     },
     {
-     "burnedKntqAmount": 337.89850434938194,
-     "kntqAmount": 338.1351989653421,
+     "burnedKntqAmount": 329.78066653000144,
+     "kntqAmount": 330.0116746795217,
      "lockedKntqAmount": 0,
      "time": 1791158400000,
-     "usdValue": 108.68862631485631
+     "usdValue": 106.07743795539866
     },
     {
-     "burnedKntqAmount": 391.4642936804806,
-     "kntqAmount": 391.73851060626237,
+     "burnedKntqAmount": 382.05956531598144,
+     "kntqAmount": 382.32719432112384,
      "lockedKntqAmount": 0,
      "time": 1791244800000,
-     "usdValue": 132.7499686214908
+     "usdValue": 129.56071888547294
     },
     {
-     "burnedKntqAmount": 277.0184173041255,
-     "kntqAmount": 277.2124659936824,
+     "burnedKntqAmount": 270.3631922714301,
+     "kntqAmount": 270.5525790410003,
      "lockedKntqAmount": 0,
      "time": 1791331200000,
-     "usdValue": 87.19751660539666
+     "usdValue": 85.1026411059673
     },
     {
-     "burnedKntqAmount": 1413.8674823253655,
-     "kntqAmount": 1414.8578827600275,
+     "burnedKntqAmount": 1379.9000430740052,
+     "kntqAmount": 1380.866649647489,
      "lockedKntqAmount": 0,
      "time": 1791417600000,
-     "usdValue": 409.45581062862846
+     "usdValue": 399.6188453206989
     },
     {
-     "burnedKntqAmount": 816.7041669795713,
-     "kntqAmount": 817.2762603268268,
+     "burnedKntqAmount": 797.0832693176592,
+     "kntqAmount": 797.6416184164176,
      "lockedKntqAmount": 0,
      "time": 1791504000000,
-     "usdValue": 237.2710064226013
+     "usdValue": 231.570692498192
     },
     {
-     "burnedKntqAmount": 611.7540495305309,
-     "kntqAmount": 568.0653689405891,
+     "burnedKntqAmount": 597.0569730548588,
+     "kntqAmount": 554.4178905513446,
      "lockedKntqAmount": 0,
      "time": 1791590400000,
-     "usdValue": 168.37213835355786
+     "usdValue": 164.32708430666807
     },
     {
-     "burnedKntqAmount": 498.0059022285378,
-     "kntqAmount": 498.3547505293437,
+     "burnedKntqAmount": 486.04156650243056,
+     "kntqAmount": 486.3820339021876,
      "lockedKntqAmount": 0,
      "time": 1791676800000,
-     "usdValue": 156.30043068665208
+     "usdValue": 152.5453932091804
     },
     {
-     "burnedKntqAmount": 704.7937473859799,
-     "kntqAmount": 705.2874485691685,
+     "burnedKntqAmount": 687.8614400103991,
+     "kntqAmount": 688.3432802765229,
      "lockedKntqAmount": 0,
      "time": 1791763200000,
-     "usdValue": 248.55719809138625
+     "usdValue": 242.58573921550092
     },
     {
-     "burnedKntqAmount": 222.48987001583316,
-     "kntqAmount": 222.64572198875007,
+     "burnedKntqAmount": 217.14466529312728,
+     "kntqAmount": 217.29677300253402,
      "lockedKntqAmount": 0,
      "time": 1791849600000,
-     "usdValue": 70.8573127269305
+     "usdValue": 69.15500222353866
     },
     {
-     "burnedKntqAmount": 454.25783098125027,
-     "kntqAmount": 454.57603417519573,
+     "burnedKntqAmount": 443.3445201715747,
+     "kntqAmount": 443.6550786974059,
      "lockedKntqAmount": 0,
      "time": 1791936000000,
-     "usdValue": 140.1039839783498
+     "usdValue": 136.73805780482246
     },
     {
-     "burnedKntqAmount": 685.9213614171036,
-     "kntqAmount": 686.4018426782504,
+     "burnedKntqAmount": 669.4424534102328,
+     "kntqAmount": 669.9113913561443,
      "lockedKntqAmount": 0,
      "time": 1792022400000,
-     "usdValue": 204.09882172095178
+     "usdValue": 199.19545247684238
     },
     {
-     "burnedKntqAmount": 580.2102044237627,
-     "kntqAmount": 580.6166360302633,
+     "burnedKntqAmount": 566.2709526069166,
+     "kntqAmount": 566.6676199030584,
      "lockedKntqAmount": 0,
      "time": 1792108800000,
-     "usdValue": 175.80923101137546
+     "usdValue": 171.58550463753912
     },
     {
-     "burnedKntqAmount": 722.0156317106192,
-     "kntqAmount": 722.5213966433038,
+     "burnedKntqAmount": 704.6695774196421,
+     "kntqAmount": 705.1631916098835,
      "lockedKntqAmount": 0,
      "time": 1792195200000,
-     "usdValue": 224.23851099157275
+     "usdValue": 218.85129606857694
     },
     {
-     "burnedKntqAmount": 643.2038655729305,
-     "kntqAmount": 643.6544236299183,
+     "burnedKntqAmount": 627.7512234383539,
+     "kntqAmount": 628.1909570696998,
      "lockedKntqAmount": 0,
      "time": 1792281600000,
-     "usdValue": 193.19106658358956
+     "usdValue": 188.54975054788105
     },
     {
-     "burnedKntqAmount": 467.908274342855,
-     "kntqAmount": 468.2360395472225,
+     "burnedKntqAmount": 456.667018650483,
+     "kntqAmount": 456.9869094643526,
      "lockedKntqAmount": 0,
      "time": 1792368000000,
-     "usdValue": 141.15685257986976
+     "usdValue": 137.76563177957658
     },
     {
-     "burnedKntqAmount": 701.7261525684954,
-     "kntqAmount": 702.2177049132218,
+     "burnedKntqAmount": 684.8675425810455,
+     "kntqAmount": 685.3472856334464,
      "lockedKntqAmount": 0,
      "time": 1792454400000,
-     "usdValue": 243.74191416155634
+     "usdValue": 237.8861400060633
     },
     {
-     "burnedKntqAmount": 997.8965467068215,
-     "kntqAmount": 998.595563551762,
+     "burnedKntqAmount": 973.9225952911925,
+     "kntqAmount": 974.6048186158681,
      "lockedKntqAmount": 0,
      "time": 1792540800000,
-     "usdValue": 377.8722161077493
+     "usdValue": 368.7940304178806
     },
     {
-     "burnedKntqAmount": 426.88038958973334,
-     "kntqAmount": 427.17941515327794,
+     "burnedKntqAmount": 416.6248077319922,
+     "kntqAmount": 416.9166493601317,
      "lockedKntqAmount": 0,
      "time": 1792627200000,
-     "usdValue": 169.08251653735337
+     "usdValue": 165.02039601987477
     },
     {
-     "burnedKntqAmount": 407.90398915501396,
-     "kntqAmount": 408.18972192830495,
+     "burnedKntqAmount": 398.1043055600404,
+     "kntqAmount": 398.38317375037707,
      "lockedKntqAmount": 0,
      "time": 1792713600000,
-     "usdValue": 166.6108151270651
+     "usdValue": 162.60807596501834
     },
     {
-     "burnedKntqAmount": 279.37247285444187,
-     "kntqAmount": 279.5681705380125,
+     "burnedKntqAmount": 272.66069284760687,
+     "kntqAmount": 272.8516889949576,
      "lockedKntqAmount": 0,
      "time": 1792800000000,
-     "usdValue": 111.1852706640632
+     "usdValue": 108.5141017078919
     },
     {
-     "burnedKntqAmount": 275.6267036647689,
-     "kntqAmount": 275.81977746402805,
+     "burnedKntqAmount": 269.00491383663905,
+     "kntqAmount": 269.19334913714965,
      "lockedKntqAmount": 0,
      "time": 1792886400000,
-     "usdValue": 104.20441404055012
+     "usdValue": 101.70095657519805
     },
     {
-     "burnedKntqAmount": 146.70284474694142,
-     "kntqAmount": 146.8056086496806,
+     "burnedKntqAmount": 143.17838433658684,
+     "kntqAmount": 143.27867938940398,
      "lockedKntqAmount": 0,
      "time": 1792972800000,
-     "usdValue": 57.53223866421402
+     "usdValue": 56.15005621341788
     },
     {
-     "burnedKntqAmount": 569.0956338982334,
-     "kntqAmount": 569.4942798624946,
+     "burnedKntqAmount": 555.4234039231443,
+     "kntqAmount": 555.8124726230982,
      "lockedKntqAmount": 0,
      "time": 1793059200000,
-     "usdValue": 238.25430462146628
+     "usdValue": 232.53036746344176
     },
     {
-     "burnedKntqAmount": 152.9179175279235,
-     "kntqAmount": 153.02503503412802,
+     "burnedKntqAmount": 149.24414318979996,
+     "kntqAmount": 149.34868725299782,
      "lockedKntqAmount": 0,
      "time": 1793145600000,
-     "usdValue": 69.76942650127536
+     "usdValue": 68.09325190506314
     },
     {
-     "burnedKntqAmount": 481.49506085244474,
-     "kntqAmount": 481.8323434708077,
+     "burnedKntqAmount": 469.9273896005136,
+     "kntqAmount": 470.25656917740133,
      "lockedKntqAmount": 0,
      "time": 1793232000000,
-     "usdValue": 225.55572281813554
+     "usdValue": 220.1368625583177
     },
     {
-     "burnedKntqAmount": 103.87051690592763,
-     "kntqAmount": 103.94327718455187,
+     "burnedKntqAmount": 101.37508114754476,
+     "kntqAmount": 101.44609339788845,
      "lockedKntqAmount": 0,
      "time": 1793318400000,
-     "usdValue": 54.34353166811072
+     "usdValue": 53.03795626326091
     },
     {
-     "burnedKntqAmount": 222.64214719336454,
-     "kntqAmount": 222.7981058458064,
+     "burnedKntqAmount": 217.29328408976946,
+     "kntqAmount": 217.44549591578044,
      "lockedKntqAmount": 0,
      "time": 1793404800000,
-     "usdValue": 118.44114850938665
+     "usdValue": 115.59566081895818
     },
     {
-     "burnedKntqAmount": 529.625053828273,
-     "kntqAmount": 529.9960510340197,
+     "burnedKntqAmount": 516.9010842435688,
+     "kntqAmount": 517.2631684322145,
      "lockedKntqAmount": 0,
      "time": 1793491200000,
-     "usdValue": 292.1224814144595
+     "usdValue": 285.1043890080322
     },
     {
-     "burnedKntqAmount": 189.81185107426737,
-     "kntqAmount": 189.94481242339532,
+     "burnedKntqAmount": 185.25171895357568,
+     "kntqAmount": 185.38148597465963,
      "lockedKntqAmount": 0,
      "time": 1793577600000,
-     "usdValue": 87.82519320100013
+     "usdValue": 85.71523809411308
     },
     {
-     "burnedKntqAmount": 910.6100973684214,
-     "kntqAmount": 911.2479709089207,
+     "burnedKntqAmount": 888.7331580154029,
+     "kntqAmount": 889.3557069720866,
      "lockedKntqAmount": 0,
      "time": 1793664000000,
-     "usdValue": 419.4391395403612
+     "usdValue": 409.36232988876094
     },
     {
-     "burnedKntqAmount": 357.80437811870354,
-     "kntqAmount": 358.0550166074296,
+     "burnedKntqAmount": 349.2083119176273,
+     "kntqAmount": 349.45292894554024,
      "lockedKntqAmount": 0,
      "time": 1793750400000,
-     "usdValue": 177.98120351473472
+     "usdValue": 173.70529661833473
     },
     {
-     "burnedKntqAmount": 425.50739853843226,
-     "kntqAmount": 425.8054623437535,
+     "burnedKntqAmount": 415.28480208470575,
+     "kntqAmount": 415.5757050603687,
      "lockedKntqAmount": 0,
      "time": 1793836800000,
-     "usdValue": 180.7339886188401
+     "usdValue": 176.39194747579774
     },
     {
-     "burnedKntqAmount": 330.99735210209815,
-     "kntqAmount": 331.2292125254687,
+     "burnedKntqAmount": 323.04531091688204,
+     "kntqAmount": 323.2716010128039,
      "lockedKntqAmount": 0,
      "time": 1793923200000,
-     "usdValue": 141.00910509401064
+     "usdValue": 137.62143385109337
     },
     {
-     "burnedKntqAmount": 236.27927672075467,
-     "kntqAmount": 236.44478803907413,
+     "burnedKntqAmount": 230.60278859248425,
+     "kntqAmount": 230.76432358648708,
      "lockedKntqAmount": 0,
      "time": 1794009600000,
-     "usdValue": 112.14437976492285
+     "usdValue": 109.45016870577786
     },
     {
-     "burnedKntqAmount": 351.0962767473172,
-     "kntqAmount": 351.34221625956195,
+     "burnedKntqAmount": 342.66136923237883,
+     "kntqAmount": 342.9014001743042,
      "lockedKntqAmount": 0,
      "time": 1794096000000,
-     "usdValue": 159.4589661409187
+     "usdValue": 155.62804647327908
     },
     {
-     "burnedKntqAmount": 351.0617439194081,
-     "kntqAmount": 351.30765926465574,
+     "burnedKntqAmount": 342.62766603790345,
+     "kntqAmount": 342.86767339343135,
      "lockedKntqAmount": 0,
      "time": 1794182400000,
-     "usdValue": 141.060669816835
+     "usdValue": 137.6717597579665
     },
     {
-     "burnedKntqAmount": 311.64150686017047,
-     "kntqAmount": 311.85980870586343,
+     "burnedKntqAmount": 304.1544799041045,
+     "kntqAmount": 304.36753716020564,
      "lockedKntqAmount": 0,
      "time": 1794268800000,
-     "usdValue": 115.58302600862021
+     "usdValue": 112.80620324162435
     },
     {
-     "burnedKntqAmount": 284.49206518871654,
-     "kntqAmount": 284.6913491201939,
+     "burnedKntqAmount": 277.65728960854807,
+     "kntqAmount": 277.8517858460436,
      "lockedKntqAmount": 0,
      "time": 1794355200000,
-     "usdValue": 93.85957203712572
+     "usdValue": 91.60464408158197
     },
     {
-     "burnedKntqAmount": 534.6397995959098,
-     "kntqAmount": 535.0143095834737,
+     "burnedKntqAmount": 521.7953533227235,
+     "kntqAmount": 522.1608659004095,
      "lockedKntqAmount": 0,
      "time": 1794441600000,
-     "usdValue": 169.15446843410487
+     "usdValue": 165.09061930930454
     },
     {
-     "burnedKntqAmount": 398.6275623999418,
-     "kntqAmount": 398.9067971279541,
+     "burnedKntqAmount": 389.05074018781465,
+     "kntqAmount": 389.3232664450692,
      "lockedKntqAmount": 0,
      "time": 1794528000000,
-     "usdValue": 117.16144740743799
+     "usdValue": 114.34670387796076
     },
     {
-     "burnedKntqAmount": 1173.9194071290626,
-     "kntqAmount": 1174.7417262741694,
+     "burnedKntqAmount": 1145.7165970028495,
+     "kntqAmount": 1146.5191603533322,
      "lockedKntqAmount": 0,
      "time": 1794614400000,
-     "usdValue": 280.5843006775286
+     "usdValue": 273.84340713036653
     },
     {
-     "burnedKntqAmount": 971.7306659154567,
-     "kntqAmount": 972.4113537969154,
+     "burnedKntqAmount": 948.3853363313286,
+     "kntqAmount": 949.0496710364453,
      "lockedKntqAmount": 0,
      "time": 1794700800000,
-     "usdValue": 233.85195862069847
+     "usdValue": 228.23378556165346
     },
     {
-     "burnedKntqAmount": 372.22161618550734,
-     "kntqAmount": 372.48235380610885,
+     "burnedKntqAmount": 363.2791832532286,
+     "kntqAmount": 363.53365678656667,
      "lockedKntqAmount": 0,
      "time": 1794787200000,
-     "usdValue": 88.27334893744802
+     "usdValue": 86.15262711943475
     },
     {
-     "burnedKntqAmount": 862.3598636718885,
-     "kntqAmount": 862.9639383875411,
+     "burnedKntqAmount": 841.6421113731301,
+     "kntqAmount": 842.2316735043547,
      "lockedKntqAmount": 0,
      "time": 1794873600000,
-     "usdValue": 192.37408718483601
+     "usdValue": 187.75239865909126
     },
     {
-     "burnedKntqAmount": 361.9096213376168,
-     "kntqAmount": 362.1631355079077,
+     "burnedKntqAmount": 353.2149287791247,
+     "kntqAmount": 353.4623524018316,
      "lockedKntqAmount": 0,
      "time": 1794960000000,
-     "usdValue": 79.02782785379914
+     "usdValue": 77.12922492576806
     },
     {
-     "burnedKntqAmount": 595.9563313841152,
-     "kntqAmount": 596.3737930088278,
+     "burnedKntqAmount": 581.6387869637146,
+     "kntqAmount": 582.0462192875525,
      "lockedKntqAmount": 0,
      "time": 1795046400000,
-     "usdValue": 138.33753678092037
+     "usdValue": 135.01404859300308
     },
     {
-     "burnedKntqAmount": 770.0590846349849,
-     "kntqAmount": 770.5985035445821,
+     "burnedKntqAmount": 751.5588110914721,
+     "kntqAmount": 752.0852707391359,
      "lockedKntqAmount": 0,
      "time": 1795132800000,
-     "usdValue": 154.31438471485194
+     "usdValue": 150.60706097062672
     },
     {
-     "burnedKntqAmount": 7615.532386783684,
-     "kntqAmount": 7620.8669934984355,
+     "burnedKntqAmount": 7432.573137102523,
+     "kntqAmount": 7437.779582634011,
      "lockedKntqAmount": 0,
      "time": 1795219200000,
-     "usdValue": 1243.264430885838
+     "usdValue": 1213.395642221121
     },
     {
-     "burnedKntqAmount": 4590.395427079334,
-     "kntqAmount": 4593.6109546143325,
+     "burnedKntqAmount": 4480.113537327832,
+     "kntqAmount": 4483.251813467229,
      "lockedKntqAmount": 0,
      "time": 1795305600000,
-     "usdValue": 778.2027130990233
+     "usdValue": 759.5067930691207
     },
     {
-     "burnedKntqAmount": 618.201698695031,
-     "kntqAmount": 618.6347429684777,
+     "burnedKntqAmount": 603.3497207635669,
+     "kntqAmount": 603.7723613710156,
      "lockedKntqAmount": 0,
      "time": 1795392000000,
-     "usdValue": 103.90756174279153
+     "usdValue": 101.41123600125148
     },
     {
-     "burnedKntqAmount": 981.3465958893263,
-     "kntqAmount": 982.0340196556211,
+     "burnedKntqAmount": 957.7702485320929,
+     "kntqAmount": 958.4411572958763,
      "lockedKntqAmount": 0,
      "time": 1795478400000,
-     "usdValue": 165.95163102199743
+     "usdValue": 161.96472841912208
     },
     {
-     "burnedKntqAmount": 2094.3555437124824,
-     "kntqAmount": 2095.822619456587,
+     "burnedKntqAmount": 2044.039728693666,
+     "kntqAmount": 2045.4715586973894,
      "lockedKntqAmount": 0,
      "time": 1795564800000,
-     "usdValue": 324.09951886505263
+     "usdValue": 316.3131945764866
     },
     {
-     "burnedKntqAmount": 2603.6719797227074,
-     "kntqAmount": 2605.4958266910585,
+     "burnedKntqAmount": 2541.120099219562,
+     "kntqAmount": 2542.9001292023213,
      "lockedKntqAmount": 0,
      "time": 1795651200000,
-     "usdValue": 426.2400450172058
+     "usdValue": 415.99984710855404
     },
     {
-     "burnedKntqAmount": 591.3930084431116,
-     "kntqAmount": 591.807273489172,
+     "burnedKntqAmount": 577.1850955099053,
+     "kntqAmount": 577.5894080512493,
      "lockedKntqAmount": 0,
      "time": 1795737600000,
-     "usdValue": 123.8981017268896
+     "usdValue": 120.92151354137924
     },
     {
-     "burnedKntqAmount": 1458.7830119834111,
-     "kntqAmount": 1459.8048753516073,
+     "burnedKntqAmount": 1423.7365002276088,
+     "kntqAmount": 1424.7338138538266,
      "lockedKntqAmount": 0,
      "time": 1795824000000,
-     "usdValue": 281.7169987302241
+     "usdValue": 274.94889269478006
     },
     {
-     "burnedKntqAmount": 2747.1179232527425,
-     "kntqAmount": 2749.0422527368128,
+     "burnedKntqAmount": 2681.119827716278,
+     "kntqAmount": 2682.997926173985,
      "lockedKntqAmount": 0,
      "time": 1795910400000,
-     "usdValue": 582.437575286504
+     "usdValue": 568.444812029996
     },
     {
-     "burnedKntqAmount": 1588.209884899362,
-     "kntqAmount": 1589.322410513444,
+     "burnedKntqAmount": 1550.0539590731294,
+     "kntqAmount": 1551.1397568313946,
      "lockedKntqAmount": 0,
      "time": 1795996800000,
-     "usdValue": 379.3536814836988
+     "usdValue": 370.2399043499433
     },
     {
-     "burnedKntqAmount": 1780.6012948874993,
-     "kntqAmount": 1781.8485888214007,
+     "burnedKntqAmount": 1737.82326436408,
+     "kntqAmount": 1739.0405927025786,
      "lockedKntqAmount": 0,
      "time": 1796083200000,
-     "usdValue": 490.53486254691006
+     "usdValue": 478.75001470754086
     },
     {
-     "burnedKntqAmount": 1860.6633149722122,
-     "kntqAmount": 1861.966691590126,
+     "burnedKntqAmount": 3029.259789661794,
+     "kntqAmount": 3031.381756800532,
      "lockedKntqAmount": 0,
      "time": 1796169600000,
-     "usdValue": 462.7170259927246
+     "usdValue": 758.8550408942353
+    },
+    {
+     "burnedKntqAmount": 4740.308117060689,
+     "kntqAmount": 4743.628657006816,
+     "lockedKntqAmount": 0,
+     "time": 1796256000000,
+     "usdValue": 959.1081588792406
     }
    ],
    "isUnconfirmed": false,
    "kind": "project",
    "logoUrl": "https://admin.km.xyz/api/media/file/markets-xyz-logo.svg",
-   "poolShare": 0.041634933621953536,
+   "poolShare": 0.04063467575039392,
    "share": 100,
    "slug": "marketsxyz",
    "title": "Markets.xyz",
    "totals": {
-    "burnedKntqAmount": 141089.18887835057,
-    "kntqAmount": 296972.66237820196,
-    "lastTime": 1796169600000,
+    "burnedKntqAmount": 143653.1997348319,
+    "kntqAmount": 295795.82338264474,
+    "lastTime": 1796256000000,
     "lockedKntqAmount": 0,
     "usdValue": 52711.334718033315
    }
@@ -1976,10 +1983,17 @@
     },
     {
      "burnedKntqAmount": 0,
-     "kntqAmount": 234667.14773505076,
-     "lockedKntqAmount": 276896.7791441107,
+     "kntqAmount": 323753.59106134775,
+     "lockedKntqAmount": 382168.77669710224,
      "time": 1796169600000,
-     "usdValue": 57986.85548459658
+     "usdValue": 79837.24237645145
+    },
+    {
+     "burnedKntqAmount": 0,
+     "kntqAmount": 304044.77474729903,
+     "lockedKntqAmount": 351199.6123149762,
+     "time": 1796256000000,
+     "usdValue": 60726.66258800958
     }
    ],
    "isUnconfirmed": false,
@@ -1991,10 +2005,10 @@
    "title": "Montra",
    "totals": {
     "burnedKntqAmount": 0,
-    "kntqAmount": 2169669.799941199,
-    "lastTime": 1796169600000,
-    "lockedKntqAmount": 3124187.117190102,
-    "usdValue": 497422.7544609074
+    "kntqAmount": 2562801.0180147947,
+    "lastTime": 1796256000000,
+    "lockedKntqAmount": 3580658.7270580702,
+    "usdValue": 579999.8039407718
    }
   },
   {
@@ -2122,11 +2136,18 @@
      "usdValue": 7692.55206993
     },
     {
-     "burnedKntqAmount": 44651.67020321,
-     "kntqAmount": 44651.67020321,
+     "burnedKntqAmount": 65013.28693888,
+     "kntqAmount": 65013.28693888,
      "lockedKntqAmount": 0,
      "time": 1796169600000,
-     "usdValue": 11104.57240318
+     "usdValue": 16177.63441265
+    },
+    {
+     "burnedKntqAmount": 112965.57046117,
+     "kntqAmount": 112965.57046117,
+     "lockedKntqAmount": 0,
+     "time": 1796256000000,
+     "usdValue": 22859.41061344
     }
    ],
    "isUnconfirmed": false,
@@ -2137,10 +2158,10 @@
    "slug": "elysium-sequencer",
    "title": "",
    "totals": {
-    "burnedKntqAmount": 527242.19914,
-    "kntqAmount": 527242.19914,
-    "usdValue": 99197.51193045,
-    "lastTime": 1796169600000,
+    "burnedKntqAmount": 660569.38633683,
+    "kntqAmount": 660569.38633683,
+    "usdValue": 127129.98455336,
+    "lastTime": 1796256000000,
     "lockedKntqAmount": 0
    }
   }
