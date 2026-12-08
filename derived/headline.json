@@ -1,16 +1,16 @@
 {
- "generatedAt": 1796700908487,
+ "generatedAt": 1796710550079,
  "headline": {
-  "nowMs": 1796700908487,
+  "nowMs": 1796710550079,
   "kntqUsd": 0.193075,
   "totalBurnedAllTime": 6190566.43354868,
   "sinkReconciliation": [
    {
     "sink": "hypercore_af",
     "balance": 6185170.45179561,
-    "ledgerSum": 6185170.451795605,
-    "residual": 4.6566128730773926e-9,
-    "ok": true
+    "ledgerSum": 6211133.874669335,
+    "residual": -25963.422873725183,
+    "ok": false
    },
    {
     "sink": "elysium_dead",
@@ -23,89 +23,89 @@
   "windows": [
    {
     "label": "24h",
-    "t0": 1796614508487,
-    "t1": 1796700908487,
+    "t0": 1796624150079,
+    "t1": 1796710550079,
     "clamped": false,
     "days": 1,
-    "burnedActual": 155850.28280804996,
+    "burnedActual": 174100.86844954,
     "burnedBySource": {
-     "protocol_buyback": 131765.10981705,
+     "protocol_buyback": 150015.69545854,
      "fees": 23085.172991,
      "unattributed": 1000
     },
-    "pendingBurn": 2486.8078962600007,
+    "pendingBurn": 2297.6760205600003,
     "estimated": 0,
-    "burnedInclEstimates": 158337.09070430996,
+    "burnedInclEstimates": 176398.5444701,
     "unlocked": {
      "kind": "actual",
      "kntq": 1666667,
-     "smoothedKntq": 2377053.0999999996,
+     "smoothedKntq": 2383252.6845732494,
      "observedKntq": 1666667,
      "scheduledKntq": 0,
      "flags": [
       "moved_ahead_of_schedule"
      ]
     },
-    "unlockedForComparison": 2377053.0999999996,
+    "unlockedForComparison": 2383252.6845732494,
     "released": 0,
-    "netSupplyChangeActual": 2221202.8171919496,
-    "netSupplyChangeInclProjected": 2221202.8171919496,
-    "coverageActual": 0.06556449361945259,
-    "coverageInclEstimates": 0.06661066625070765,
-    "purchasesUsd": 27389.567996080426
+    "netSupplyChangeActual": 2209151.8161237095,
+    "netSupplyChangeInclProjected": 2209151.8161237095,
+    "coverageActual": 0.07305178740655227,
+    "coverageInclEstimates": 0.07401587989889806,
+    "purchasesUsd": 25678.307990031608
    },
    {
     "label": "7d",
-    "t0": 1796096108487,
-    "t1": 1796700908487,
+    "t0": 1796105750079,
+    "t1": 1796710550079,
     "clamped": false,
     "days": 7,
-    "burnedActual": 728892.8474762298,
+    "burnedActual": 750120.3977827998,
     "burnedBySource": {
-     "protocol_buyback": 675554.1308739595,
+     "protocol_buyback": 696781.6811805298,
      "fees": 52129.672754,
      "unattributed": 1209.04384827
     },
-    "pendingBurn": 50216.08971160001,
+    "pendingBurn": 49796.88238180001,
     "estimated": 0,
-    "burnedInclEstimates": 779108.9371878298,
+    "burnedInclEstimates": 799917.2801645998,
     "unlocked": {
      "kind": "actual",
      "kntq": 1800000,
-     "smoothedKntq": 16627519.174693115,
+     "smoothedKntq": 16634214.724693116,
      "observedKntq": 1800000,
      "scheduledKntq": 0,
      "flags": [
       "moved_ahead_of_schedule"
      ]
     },
-    "unlockedForComparison": 16627519.174693115,
+    "unlockedForComparison": 16634214.724693116,
     "released": 0,
-    "netSupplyChangeActual": 15898626.327216886,
-    "netSupplyChangeInclProjected": 15898626.327216886,
-    "coverageActual": 0.043836536275693845,
-    "coverageInclEstimates": 0.046856595322627814,
-    "purchasesUsd": 172186.22461326438
+    "netSupplyChangeActual": 15884094.326910317,
+    "netSupplyChangeInclProjected": 15884094.326910317,
+    "coverageActual": 0.04509502914311086,
+    "coverageInclEstimates": 0.048088671055636946,
+    "purchasesUsd": 170554.3649555495
    },
    {
     "label": "since 11 Nov",
     "t0": 1794330000000,
-    "t1": 1796700908487,
+    "t1": 1796710550079,
     "clamped": false,
-    "days": 27.44107045138889,
-    "burnedActual": 1624571.8429658392,
+    "days": 27.55266295138889,
+    "burnedActual": 1650535.265839569,
     "burnedBySource": {
-     "protocol_buyback": 1433215.4964340199,
+     "protocol_buyback": 1459178.9193077497,
      "unattributed": 5066.43973582,
      "fees": 186289.906796
     },
     "pendingBurn": 325790.23631202,
     "estimated": 137631.0921313847,
-    "burnedInclEstimates": 2087993.1714092437,
+    "burnedInclEstimates": 2113956.5942829736,
     "unlocked": {
      "kind": "actual",
      "kntq": 72978260,
-     "smoothedKntq": 26791514.564185556,
+     "smoothedKntq": 27062975.446820553,
      "observedKntq": 72978260,
      "scheduledKntq": 12916666.666666666,
      "flags": [
@@ -114,10 +114,10 @@
     },
     "unlockedForComparison": 72978260,
     "released": 854381,
-    "netSupplyChangeActual": 72208069.15703416,
-    "netSupplyChangeInclProjected": 72208069.15703416,
-    "coverageActual": 0.02226103832793272,
-    "coverageInclEstimates": 0.02861116682432883,
+    "netSupplyChangeActual": 72182105.73416044,
+    "netSupplyChangeInclProjected": 72182105.73416044,
+    "coverageActual": 0.022616807605985247,
+    "coverageInclEstimates": 0.02896693610238136,
     "purchasesUsd": 501124.967654828
    }
   ],
@@ -129,36 +129,37 @@
   },
   "firstTranche": {
    "timeMs": 1795779377000,
-   "msUntil": -921531487,
+   "msUntil": -931173079,
    "unverified": true
   },
   "runRate": {
-   "kntqPerDay": 54849.74204247762,
+   "kntqPerDay": 55686.62847829796,
    "daysUsed": 30,
    "shortHistory": false
   },
   "crossover": {
    "lastingMs": null,
    "firstMs": null,
-   "behindFromMs": 1796700908487
+   "behindFromMs": 1796710550079
   },
   "breakEven": {
    "requiredUsdPerDay": 83129.51388888889,
-   "currentUsdPerDay": 24598.032087609197,
-   "gapUsdPerDay": 58531.48180127969,
-   "covered": 0.29590010739731964
+   "currentUsdPerDay": 24364.909279364216,
+   "gapUsdPerDay": 58764.60460952467,
+   "covered": 0.2930957747681577
   },
   "flow": {
-   "buyUsdPerDay": 24598.032087609197,
-   "sellUsdPerDay": 458622.6092362676,
+   "buyUsdPerDay": 24364.909279364216,
+   "sellUsdPerDay": 458807.2868528748,
    "sellBySource": {
-    "unlocks": 458622.6092362676,
+    "unlocks": 458807.2868528748,
     "growth_foundation": 0
    },
    "windowDays": 7
   },
   "flags": [
-   "moved_ahead_of_schedule"
+   "moved_ahead_of_schedule",
+   "sink_outflow:hypercore_af"
   ]
  }
 }
