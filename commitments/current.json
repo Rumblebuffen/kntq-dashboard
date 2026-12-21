@@ -10,11 +10,6 @@
    "share": 20,
    "burnShare": null
   },
-  "elysium-name-service-ely": {
-   "title": "Elysium name service",
-   "share": 50,
-   "burnShare": null
-  },
   "marketsxyz": {
    "title": "Markets.xyz",
    "share": 100,
@@ -23,11 +18,6 @@
   "oku": {
    "title": "Oku",
    "share": 30,
-   "burnShare": null
-  },
-  "oxley": {
-   "title": "Oxley",
-   "share": 25,
    "burnShare": null
   },
   "ascend": {
@@ -42,7 +32,7 @@
   },
   "dawn": {
    "title": "Dawn",
-   "share": 40,
+   "share": 50,
    "burnShare": null
   },
   "nest": {

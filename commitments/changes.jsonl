@@ -74,3 +74,6 @@
 {"t":1796644161758,"kind":"new_project","slug":"lifi","detail":"New ecosystem page: https://elysium.kinetiq.xyz/ecosystem/lifi"}
 {"t":1796644161758,"kind":"new_project","slug":"perpium","detail":"New ecosystem page: https://elysium.kinetiq.xyz/ecosystem/perpium"}
 {"t":1797270242108,"kind":"new_project","slug":"leash","detail":"New ecosystem page: https://elysium.kinetiq.xyz/ecosystem/leash"}
+{"t":1797844569376,"kind":"changed_commitment","slug":"dawn","detail":"Dawn: was \"undefined\" (share 40%, burn share not stated), now \"undefined\" (share 50%, burn share not stated)"}
+{"t":1797844569376,"kind":"removed_commitment","slug":"elysium-name-service-ely","detail":"Elysium name service is no longer in Kinetiq's buyback feed"}
+{"t":1797844569376,"kind":"removed_commitment","slug":"oxley","detail":"Oxley is no longer in Kinetiq's buyback feed"}
