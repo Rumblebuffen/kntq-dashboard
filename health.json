@@ -84,15 +84,15 @@
   "consecutiveFailures": 0
  },
  "af_ledger_full": {
-  "lastOkMs": 1797901197382,
+  "lastOkMs": 1797982363173,
   "lastErrorMs": null,
   "lastError": null,
   "consecutiveFailures": 0
  },
  "kpoints_holders": {
-  "lastOkMs": 1797803704390,
+  "lastOkMs": 1797982363173,
   "lastErrorMs": 1797901197382,
   "lastError": "Error: eth_call: {\"code\":-32005,\"message\":\"rate limited\"}",
-  "consecutiveFailures": 1
+  "consecutiveFailures": 0
  }
 }
