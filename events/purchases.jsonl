@@ -8991,3 +8991,15 @@
 {"id":"ely:0xdb58e8e7596cd937c72e6899f58b9861d2e7cc07c9b19c8c7a3dadbd62b88596:1","t":1798056861000,"source":"partner:ascend","kntq":0.00002255,"usd":0.0000043871025}
 {"id":"ely:0x15adf684b7718eafe1a9153d79dab27e74b9d9cafa8c75f6330842118d8ebcea:0","t":1798060524000,"source":"partner:ascend","kntq":41.81985502,"usd":8.0687228275588}
 {"id":"ely:0x15adf684b7718eafe1a9153d79dab27e74b9d9cafa8c75f6330842118d8ebcea:1","t":1798060524000,"source":"partner:ascend","kntq":62.72978253,"usd":12.1030842413382}
+{"id":"fill:1798070108082:1307.55:0.19227","t":1798070108082,"source":"protocol_buyback","kntq":1307.55,"usd":251.4026385}
+{"id":"fill:1798070108082:219.89:0.19238","t":1798070108082,"source":"protocol_buyback","kntq":219.89,"usd":42.3024382}
+{"id":"fill:1798073713226:1288.58:0.19279","t":1798073713226,"source":"protocol_buyback","kntq":1288.58,"usd":248.42533819999997}
+{"id":"fill:1798073713226:208.23:0.19289","t":1798073713226,"source":"protocol_buyback","kntq":208.23,"usd":40.1654847}
+{"id":"fill:1798073731676:1271.34:0.1928","t":1798073731676,"source":"protocol_buyback","kntq":1271.34,"usd":245.114352}
+{"id":"fill:1798073731676:134.62:0.19289","t":1798073731676,"source":"protocol_buyback","kntq":134.62,"usd":25.9668518}
+{"id":"fill:1798077337086:1272.12:0.19291","t":1798077337086,"source":"protocol_buyback","kntq":1272.12,"usd":245.40466919999997}
+{"id":"fill:1798077337086:133.92:0.19328","t":1798077337086,"source":"protocol_buyback","kntq":133.92,"usd":25.8840576}
+{"id":"fill:1798080947286:517.49:0.19324","t":1798080947286,"source":"protocol_buyback","kntq":517.49,"usd":99.9997676}
+{"id":"fill:1798080947286:886.07:0.19327","t":1798080947286,"source":"protocol_buyback","kntq":886.07,"usd":171.25074890000002}
+{"id":"ely:0xabca3604293333d6f988f5a88a30eb6904acc7c789065c6897e47e74bcf6de37:5","t":1798070457000,"source":"partner:ascend","kntq":0.53913303,"usd":0.1039610221749}
+{"id":"ely:0xabca3604293333d6f988f5a88a30eb6904acc7c789065c6897e47e74bcf6de37:6","t":1798070457000,"source":"partner:ascend","kntq":0.80869954,"usd":0.1559415322982}
