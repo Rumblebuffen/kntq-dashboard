@@ -9287,3 +9287,15 @@
 {"id":"fill:1798322470085:78.91:0.19523","t":1798322470085,"source":"protocol_buyback","kntq":78.91,"usd":15.405599299999999}
 {"id":"ely:0x1fd120fc7d4cefc43e4b93745643d36659e2d6dd5ed1df5b6063319361d82744:8","t":1798321677000,"source":"partner:ascend","kntq":6.6634227,"usd":1.298967621138}
 {"id":"ely:0x1fd120fc7d4cefc43e4b93745643d36659e2d6dd5ed1df5b6063319361d82744:9","t":1798321677000,"source":"partner:ascend","kntq":9.99513405,"usd":1.948451431707}
+{"id":"fill:1798326071988:569.91:0.19453","t":1798326071988,"source":"protocol_buyback","kntq":569.91,"usd":110.8645923}
+{"id":"fill:1798326071988:989.39:0.19458","t":1798326071988,"source":"protocol_buyback","kntq":989.39,"usd":192.5155062}
+{"id":"fill:1798326090942:1036.76:0.19493","t":1798326090942,"source":"protocol_buyback","kntq":1036.76,"usd":202.0956268}
+{"id":"fill:1798329696693:857.51:0.19482","t":1798329696693,"source":"protocol_buyback","kntq":857.51,"usd":167.0600982}
+{"id":"fill:1798329696693:180.42:0.19484","t":1798329696693,"source":"protocol_buyback","kntq":180.42,"usd":35.1530328}
+{"id":"fill:1798333305545:1038.57:0.19471","t":1798333305545,"source":"protocol_buyback","kntq":1038.57,"usd":202.2199647}
+{"id":"fill:1798336912559:53.91:0.19476","t":1798336912559,"source":"protocol_buyback","kntq":53.91,"usd":10.499511599999998}
+{"id":"fill:1798336912559:512.92:0.19496","t":1798336912559,"source":"protocol_buyback","kntq":512.92,"usd":99.9988832}
+{"id":"fill:1798336912559:174.86:0.19504","t":1798336912559,"source":"protocol_buyback","kntq":174.86,"usd":34.1046944}
+{"id":"fill:1798336912559:296.56:0.19512","t":1798336912559,"source":"protocol_buyback","kntq":296.56,"usd":57.864787199999995}
+{"id":"ely:0x710cafab18f44fda3e0a0c929fce6b4173e542b3e7262da21c3fcb6643ce70e1:2","t":1798328974000,"source":"partner:ascend","kntq":0.00488347,"usd":0.0009521789805999999}
+{"id":"ely:0x710cafab18f44fda3e0a0c929fce6b4173e542b3e7262da21c3fcb6643ce70e1:3","t":1798328974000,"source":"partner:ascend","kntq":0.0073252,"usd":0.0014282674959999997}
