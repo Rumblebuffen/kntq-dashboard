@@ -1,14 +1,14 @@
 {
- "generatedAt": 1798339096034,
+ "generatedAt": 1798367154668,
  "headline": {
-  "nowMs": 1798339096034,
-  "kntqUsd": 0.194245,
-  "totalBurnedAllTime": 7582082.1587357195,
+  "nowMs": 1798367154668,
+  "kntqUsd": 0.192885,
+  "totalBurnedAllTime": 7590462.42843821,
   "sinkReconciliation": [
    {
     "sink": "hypercore_af",
-    "balance": 7576686.17698265,
-    "ledgerSum": 7576686.176982644,
+    "balance": 7585066.44668514,
+    "ledgerSum": 7585066.446685134,
     "residual": 5.587935447692871e-9,
     "ok": true
    },
@@ -23,86 +23,86 @@
   "windows": [
    {
     "label": "24h",
-    "t0": 1798252696034,
-    "t1": 1798339096034,
+    "t0": 1798280754668,
+    "t1": 1798367154668,
     "clamped": false,
     "days": 1,
-    "burnedActual": 37096.923965270005,
+    "burnedActual": 32875.19124807,
     "burnedBySource": {
-     "protocol_buyback": 37096.923965270005
+     "protocol_buyback": 32875.19124807
     },
-    "pendingBurn": 125.87791292,
+    "pendingBurn": 49.649778000000005,
     "estimated": 0,
-    "burnedInclEstimates": 37222.80187819,
+    "burnedInclEstimates": 32924.84102607,
     "unlocked": {
      "kind": "actual",
      "kntq": 0,
-     "smoothedKntq": 917927.9109403474,
+     "smoothedKntq": 782222.2333333334,
      "observedKntq": 0,
      "scheduledKntq": 0,
      "flags": [
       "moved_ahead_of_schedule"
      ]
     },
-    "unlockedForComparison": 917927.9109403474,
+    "unlockedForComparison": 782222.2333333334,
     "released": 0,
-    "netSupplyChangeActual": 880830.9869750773,
-    "netSupplyChangeInclProjected": 880830.9869750773,
-    "coverageActual": 0.040413766182648296,
-    "coverageInclEstimates": 0.040550898860955295,
-    "purchasesUsd": 7347.245140087862
+    "netSupplyChangeActual": 749347.0420852634,
+    "netSupplyChangeInclProjected": 749347.0420852634,
+    "coverageActual": 0.04202794275991984,
+    "coverageInclEstimates": 0.04209141548657506,
+    "purchasesUsd": 6454.379012698322
    },
    {
     "label": "7d",
-    "t0": 1797734296034,
-    "t1": 1798339096034,
+    "t0": 1797762354668,
+    "t1": 1798367154668,
     "clamped": false,
     "days": 7,
-    "burnedActual": 287195.86000072974,
+    "burnedActual": 278505.4775296398,
     "burnedBySource": {
-     "protocol_buyback": 265025.5022081299,
+     "protocol_buyback": 256335.11973703993,
      "fees": 22170.3577926
     },
-    "pendingBurn": 1351.18457862,
+    "pendingBurn": 1303.66755276,
     "estimated": 0,
-    "burnedInclEstimates": 288547.04457934975,
+    "burnedInclEstimates": 279809.1450823998,
     "unlocked": {
      "kind": "actual",
      "kntq": 0,
-     "smoothedKntq": 15734522.897051457,
+     "smoothedKntq": 15180513.612291876,
      "observedKntq": 0,
      "scheduledKntq": 0,
      "flags": [
       "moved_ahead_of_schedule"
      ]
     },
-    "unlockedForComparison": 15734522.897051457,
+    "unlockedForComparison": 15180513.612291876,
     "released": 0,
-    "netSupplyChangeActual": 15447327.037050728,
-    "netSupplyChangeInclProjected": 15447327.037050728,
-    "coverageActual": 0.018252594112945636,
-    "coverageInclEstimates": 0.01833846799596456,
-    "purchasesUsd": 53733.400599521614
+    "netSupplyChangeActual": 14902008.134762237,
+    "netSupplyChangeInclProjected": 14902008.134762237,
+    "coverageActual": 0.018346248660791684,
+    "coverageInclEstimates": 0.01843212635808543,
+    "purchasesUsd": 51634.175327923964
    },
    {
     "label": "since 11 Nov",
     "t0": 1794330000000,
-    "t1": 1798339096034,
+    "t1": 1798367154668,
     "clamped": false,
-    "days": 46.401574467592596,
-    "burnedActual": 3016087.5681528854,
+    "days": 46.726327175925924,
+    "burnedActual": 3024467.8378553754,
     "burnedBySource": {
-     "protocol_buyback": 2766958.792175764,
+     "protocol_buyback": 2775339.061878254,
      "unattributed": 17014.34034692,
      "fees": 232114.4356302
     },
-    "pendingBurn": 340930.46931190963,
+    "pendingBurn": 340946.2966763196,
     "estimated": 137631.0921313847,
-    "burnedInclEstimates": 3494649.12959618,
+    "burnedInclEstimates": 3503045.2266630796,
     "unlocked": {
      "kind": "actual",
      "kntq": 74644927,
-     "smoothedKntq": 71749875.87973021,
+     "smoothedKntq": 72003904.66852374,
      "observedKntq": 74644927,
      "scheduledKntq": 12916666.666666666,
      "flags": [
@@ -111,45 +111,45 @@
     },
     "unlockedForComparison": 74644927,
     "released": 72354381,
-    "netSupplyChangeActual": 143983220.43184713,
-    "netSupplyChangeInclProjected": 143983220.43184713,
-    "coverageActual": 0.040405794330174445,
-    "coverageInclEstimates": 0.046816967609817337,
-    "purchasesUsd": 761419.6118560245
+    "netSupplyChangeActual": 143974840.16214463,
+    "netSupplyChangeInclProjected": 143974840.16214463,
+    "coverageActual": 0.04051806277277725,
+    "coverageInclEstimates": 0.046929448087786055,
+    "purchasesUsd": 763046.1775218223
    }
   ],
   "tranche": {
    "kntq": 12916666.666666666,
-   "usd": 2508997.9166666665,
+   "usd": 2491431.25,
    "contributorsKntq": 9791666.666666666,
    "investorsKntq": 3125000
   },
   "firstTranche": {
    "timeMs": 1795779377000,
-   "msUntil": -2559719034,
+   "msUntil": -2587777668,
    "unverified": true
   },
   "runRate": {
-   "kntqPerDay": 77172.87601430615,
+   "kntqPerDay": 77291.55621330683,
    "daysUsed": 30,
    "shortHistory": false
   },
   "crossover": {
-   "lastingMs": 2142027337342.9636,
-   "firstMs": 2142027337342.9636,
-   "behindFromMs": 1798339096034
+   "lastingMs": 2141518299220.101,
+   "firstMs": 2141518299220.101,
+   "behindFromMs": 1798367154668
   },
   "breakEven": {
-   "requiredUsdPerDay": 83633.26388888889,
-   "currentUsdPerDay": 7676.2000856459445,
-   "gapUsdPerDay": 75957.06380324294,
-   "covered": 0.09178405491676342
+   "requiredUsdPerDay": 83047.70833333333,
+   "currentUsdPerDay": 7376.310761131995,
+   "gapUsdPerDay": 75671.39757220133,
+   "covered": 0.0888201602327818
   },
   "flow": {
-   "buyUsdPerDay": 7676.2000856459445,
-   "sellUsdPerDay": 436621.77144825144,
+   "buyUsdPerDay": 7376.310761131995,
+   "sellUsdPerDay": 418299.0525867027,
    "sellBySource": {
-    "unlocks": 436621.77144825144,
+    "unlocks": 418299.0525867027,
     "growth_foundation": 0
    },
    "windowDays": 7
